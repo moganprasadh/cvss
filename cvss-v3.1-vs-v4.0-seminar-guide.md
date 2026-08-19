@@ -1,4 +1,4 @@
-# CVSS v3.1 vs v4.0 — Seminar Guide
+# CVSS v3.1 vs v4.0
 
 A teaching reference for presenting the differences between CVSS v3.1 and v4.0 to a security team. Structured so you can lift sections straight into slides, and includes discussion prompts and a worked example for a hands-on segment.
 
@@ -181,32 +181,10 @@ Scenario: an authenticated file-upload endpoint lets a low-privileged user uploa
 
 Walking through this live is the fastest way to make Section 3's Scope-split explanation click — ask the room to score it in v3.1 first, then have them redo it in v4.0 and compare where the reasoning diverges.
 
----
-
-## 14. Suggested seminar agenda (75–90 min)
-
-1. **Why this matters** (5 min) — Section 1
-2. **Orientation table walkthrough** (10 min) — Section 2
-3. **Deep dive: Scope → Vulnerable/Subsequent System** (15 min) — Section 3, use the diagram/table
-4. **Base metric changes** (15 min) — Section 4, emphasize AC/AT split and UI granularity
-5. **Threat, Environmental, Supplemental** (15 min) — Sections 5–7
-6. **Scoring methodology reality check** (10 min) — Section 9, sets expectations for tooling
-7. **Live worked example** (10 min) — Section 13, score it together
-8. **Operational rollout plan for our team** (10 min) — Section 12, turn into action items
 
 ---
 
-## 15. Discussion / quiz questions
-
-1. A vulnerability requires winning a race condition. Is that `AC:H` or `AT:P` in v4.0, and why did it move?
-2. Why does v4.0's Environmental group default `Not Defined` to High instead of Medium — what philosophy does that reflect?
-3. A vendor advisory publishes only a CVSS-B score. What does that tell you — and *not* tell you — about the Threat and Environmental context under v4.0's rules?
-4. Why can't you hand-verify a v4.0 score from the specification the way you could a v3.1 score?
-5. Name one Supplemental metric your team should track internally even though it never changes the number, and explain why.
-
----
-
-## 16. Further reading
+## 14. Further reading
 
 - [CVSS v3.1 Specification Document](https://www.first.org/cvss/v3.1/specification-document)
 - [CVSS v4.0 Specification Document](https://www.first.org/cvss/v4.0/specification-document)
